@@ -11,7 +11,9 @@
 #include <spawn.h>
 #endif
 #include <dirent.h>
+#ifndef DARLING // CoreAnalytics only serves the job count report
 #include <CoreAnalytics/CoreAnalytics.h>
+#endif
 
 extern char **environ;
 
@@ -20,6 +22,7 @@ extern char **environ;
 #define MONTHLY_PATH		"/etc/periodic/monthly"
 #define EXPECTED_SCRIPT		"999.local"
 
+#ifndef DARLING
 static unsigned int
 get_file_count(char *directory_path)
 {
@@ -74,6 +77,7 @@ report_job_count(void) {
 
 	analytics_send_event_lazy("com.apple.crontabs.periodic.jobcount", ^xpc_object_t(void) {return dict;});
 }
+#endif // DARLING
 
 int
 main(int argc, char *argv[])
@@ -142,7 +146,9 @@ main(int argc, char *argv[])
 		}
 	});
 
+#ifndef DARLING
 	report_job_count();
+#endif
 
 	dispatch_main();
 }
