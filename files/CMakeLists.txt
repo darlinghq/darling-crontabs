@@ -11,7 +11,9 @@ install(FILES
 
 	DESTINATION libexec/darling/System/Library/LaunchDaemons)
 
-install(DIRECTORY daily weekly monthly DESTINATION libexec/darling/private/etc/periodic)
+# periodic(8) skips scripts that are not executable
+install(DIRECTORY daily weekly monthly DESTINATION libexec/darling/private/etc/periodic
+	FILE_PERMISSIONS OWNER_READ OWNER_WRITE OWNER_EXECUTE GROUP_READ GROUP_EXECUTE WORLD_READ WORLD_EXECUTE)
 
 install(FILES newsyslog.conf DESTINATION libexec/darling/private/etc)
 
