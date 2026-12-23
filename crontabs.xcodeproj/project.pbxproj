@@ -3,7 +3,7 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 46;
+	objectVersion = 54;
 	objects = {
 
 /* Begin PBXAggregateTarget section */
@@ -42,6 +42,7 @@
 /* End PBXAggregateTarget section */
 
 /* Begin PBXBuildFile section */
+		D01BE97C2A7C4B210025AD95 /* CoreAnalytics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D01BE97B2A7C4B210025AD95 /* CoreAnalytics.framework */; };
 		FDB436531492D37200D5E278 /* newsyslog.c in Sources */ = {isa = PBXBuildFile; fileRef = FDB4364E1492D37200D5E278 /* newsyslog.c */; };
 		FDB436541492D37200D5E278 /* ptimes.c in Sources */ = {isa = PBXBuildFile; fileRef = FDB436511492D37200D5E278 /* ptimes.c */; };
 		FDB436551492D3A300D5E278 /* newsyslog.conf.5 in Install man5 */ = {isa = PBXBuildFile; fileRef = FDB4364F1492D37200D5E278 /* newsyslog.conf.5 */; };
@@ -54,18 +55,8 @@
 		FDB436921492DBCD00D5E278 /* newsyslog.conf in Install etc */ = {isa = PBXBuildFile; fileRef = FDB4367C1492DB0B00D5E278 /* newsyslog.conf */; };
 		FDB436941492DBE400D5E278 /* periodic.conf in Install etc/defaults */ = {isa = PBXBuildFile; fileRef = FDB4367D1492DB0B00D5E278 /* periodic.conf */; };
 		FDB436961492DC1300D5E278 /* periodic.conf.5 in Install man5 */ = {isa = PBXBuildFile; fileRef = FDB4367E1492DB0B00D5E278 /* periodic.conf.5 */; };
-		FDB4369A1492DCFB00D5E278 /* 110.clean-tmps in Install daily */ = {isa = PBXBuildFile; fileRef = FDB436681492DB0B00D5E278 /* 110.clean-tmps */; };
-		FDB4369B1492DCFE00D5E278 /* 130.clean-msgs in Install daily */ = {isa = PBXBuildFile; fileRef = FDB436691492DB0B00D5E278 /* 130.clean-msgs */; };
-		FDB4369C1492DD0000D5E278 /* 140.clean-rwho in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366A1492DB0B00D5E278 /* 140.clean-rwho */; };
-		FDB4369D1492DD0200D5E278 /* 199.clean-fax in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366B1492DB0B00D5E278 /* 199.clean-fax */; };
-		FDB4369E1492DD0500D5E278 /* 310.accounting in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366C1492DB0B00D5E278 /* 310.accounting */; };
-		FDB4369F1492DD0800D5E278 /* 400.status-disks in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366D1492DB0B00D5E278 /* 400.status-disks */; };
-		FDB436A01492DD0A00D5E278 /* 420.status-network in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366E1492DB0B00D5E278 /* 420.status-network */; };
-		FDB436A11492DD0E00D5E278 /* 430.status-rwho in Install daily */ = {isa = PBXBuildFile; fileRef = FDB4366F1492DB0B00D5E278 /* 430.status-rwho */; };
 		FDB436A21492DD1100D5E278 /* 999.local in Install daily */ = {isa = PBXBuildFile; fileRef = FDB436701492DB0B00D5E278 /* 999.local */; };
 		FDB436A41492DD2100D5E278 /* 999.local in Install weekly */ = {isa = PBXBuildFile; fileRef = FDB436811492DB0B00D5E278 /* 999.local */; };
-		FDB436A51492DD2700D5E278 /* 199.rotate-fax in Install monthly */ = {isa = PBXBuildFile; fileRef = FDB436791492DB0B00D5E278 /* 199.rotate-fax */; };
-		FDB436A61492DD2900D5E278 /* 200.accounting in Install monthly */ = {isa = PBXBuildFile; fileRef = FDB4367A1492DB0B00D5E278 /* 200.accounting */; };
 		FDB436A71492DD2B00D5E278 /* 999.local in Install monthly */ = {isa = PBXBuildFile; fileRef = FDB4367B1492DB0B00D5E278 /* 999.local */; };
 		FDCEF0AA162E12DC002D6429 /* periodic-wrapper.c in Sources */ = {isa = PBXBuildFile; fileRef = FDCEF0A9162E12DC002D6429 /* periodic-wrapper.c */; };
 		FDCEF0AE162E1659002D6429 /* periodic-wrapper.8 in Install man8 */ = {isa = PBXBuildFile; fileRef = FDCEF0AD162E1653002D6429 /* periodic-wrapper.8 */; };
@@ -183,14 +174,6 @@
 			dstPath = /private/etc/periodic/daily;
 			dstSubfolderSpec = 0;
 			files = (
-				FDB4369A1492DCFB00D5E278 /* 110.clean-tmps in Install daily */,
-				FDB4369B1492DCFE00D5E278 /* 130.clean-msgs in Install daily */,
-				FDB4369C1492DD0000D5E278 /* 140.clean-rwho in Install daily */,
-				FDB4369D1492DD0200D5E278 /* 199.clean-fax in Install daily */,
-				FDB4369E1492DD0500D5E278 /* 310.accounting in Install daily */,
-				FDB4369F1492DD0800D5E278 /* 400.status-disks in Install daily */,
-				FDB436A01492DD0A00D5E278 /* 420.status-network in Install daily */,
-				FDB436A11492DD0E00D5E278 /* 430.status-rwho in Install daily */,
 				FDB436A21492DD1100D5E278 /* 999.local in Install daily */,
 			);
 			name = "Install daily";
@@ -213,8 +196,6 @@
 			dstPath = /private/etc/periodic/monthly;
 			dstSubfolderSpec = 0;
 			files = (
-				FDB436A51492DD2700D5E278 /* 199.rotate-fax in Install monthly */,
-				FDB436A61492DD2900D5E278 /* 200.accounting in Install monthly */,
 				FDB436A71492DD2B00D5E278 /* 999.local in Install monthly */,
 			);
 			name = "Install monthly";
@@ -223,6 +204,7 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		D01BE97B2A7C4B210025AD95 /* CoreAnalytics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreAnalytics.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX14.0.Internal.sdk/System/Library/PrivateFrameworks/CoreAnalytics.framework; sourceTree = DEVELOPER_DIR; };
 		FDB436301492D25500D5E278 /* newsyslog */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = newsyslog; sourceTree = BUILT_PRODUCTS_DIR; };
 		FDB4364A1492D37200D5E278 /* extern.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = extern.h; sourceTree = "<group>"; };
 		FDB4364D1492D37200D5E278 /* newsyslog.8 */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = newsyslog.8; sourceTree = "<group>"; };
@@ -232,27 +214,17 @@
 		FDB436511492D37200D5E278 /* ptimes.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = ptimes.c; sourceTree = "<group>"; };
 		FDB4365B1492D3D900D5E278 /* periodic.8 */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = periodic.8; sourceTree = "<group>"; };
 		FDB4365C1492D3D900D5E278 /* periodic.sh */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.script.sh; path = periodic.sh; sourceTree = "<group>"; };
-		FDB436681492DB0B00D5E278 /* 110.clean-tmps */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "110.clean-tmps"; sourceTree = "<group>"; };
-		FDB436691492DB0B00D5E278 /* 130.clean-msgs */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "130.clean-msgs"; sourceTree = "<group>"; };
-		FDB4366A1492DB0B00D5E278 /* 140.clean-rwho */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "140.clean-rwho"; sourceTree = "<group>"; };
-		FDB4366B1492DB0B00D5E278 /* 199.clean-fax */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "199.clean-fax"; sourceTree = "<group>"; };
-		FDB4366C1492DB0B00D5E278 /* 310.accounting */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = 310.accounting; sourceTree = "<group>"; };
-		FDB4366D1492DB0B00D5E278 /* 400.status-disks */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "400.status-disks"; sourceTree = "<group>"; };
-		FDB4366E1492DB0B00D5E278 /* 420.status-network */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "420.status-network"; sourceTree = "<group>"; };
-		FDB4366F1492DB0B00D5E278 /* 430.status-rwho */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "430.status-rwho"; sourceTree = "<group>"; };
 		FDB436701492DB0B00D5E278 /* 999.local */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = 999.local; sourceTree = "<group>"; };
 		FDB436721492DB0B00D5E278 /* com.apple.newsyslog.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = com.apple.newsyslog.plist; sourceTree = "<group>"; };
 		FDB436731492DB0B00D5E278 /* com.apple.periodic-daily.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "com.apple.periodic-daily.plist"; sourceTree = "<group>"; };
 		FDB436741492DB0B00D5E278 /* com.apple.periodic-monthly.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "com.apple.periodic-monthly.plist"; sourceTree = "<group>"; };
 		FDB436751492DB0B00D5E278 /* com.apple.periodic-weekly.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "com.apple.periodic-weekly.plist"; sourceTree = "<group>"; };
-		FDB436791492DB0B00D5E278 /* 199.rotate-fax */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "199.rotate-fax"; sourceTree = "<group>"; };
-		FDB4367A1492DB0B00D5E278 /* 200.accounting */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = 200.accounting; sourceTree = "<group>"; };
 		FDB4367B1492DB0B00D5E278 /* 999.local */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = 999.local; sourceTree = "<group>"; };
 		FDB4367C1492DB0B00D5E278 /* newsyslog.conf */ = {isa = PBXFileReference; lastKnownFileType = text; path = newsyslog.conf; sourceTree = "<group>"; };
 		FDB4367D1492DB0B00D5E278 /* periodic.conf */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = periodic.conf; sourceTree = "<group>"; };
 		FDB4367E1492DB0B00D5E278 /* periodic.conf.5 */ = {isa = PBXFileReference; lastKnownFileType = text; path = periodic.conf.5; sourceTree = "<group>"; };
 		FDB436811492DB0B00D5E278 /* 999.local */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = 999.local; sourceTree = "<group>"; };
-		FDCEF0A9162E12DC002D6429 /* periodic-wrapper.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "periodic-wrapper.c"; sourceTree = "<group>"; };
+		FDCEF0A9162E12DC002D6429 /* periodic-wrapper.c */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.c; path = "periodic-wrapper.c"; sourceTree = "<group>"; usesTabs = 1; };
 		FDCEF0AC162E140E002D6429 /* periodic-wrapper */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.executable"; includeInIndex = 0; path = "periodic-wrapper"; sourceTree = BUILT_PRODUCTS_DIR; };
 		FDCEF0AD162E1653002D6429 /* periodic-wrapper.8 */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; path = "periodic-wrapper.8"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -269,12 +241,21 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D01BE97C2A7C4B210025AD95 /* CoreAnalytics.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		D01BE97A2A7C4B210025AD95 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D01BE97B2A7C4B210025AD95 /* CoreAnalytics.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		FDB4361B1492D22C00D5E278 = {
 			isa = PBXGroup;
 			children = (
@@ -282,6 +263,7 @@
 				FDB436491492D37200D5E278 /* newsyslog */,
 				FDB436581492D3D900D5E278 /* periodic */,
 				FDB436311492D25500D5E278 /* Products */,
+				D01BE97A2A7C4B210025AD95 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -335,14 +317,6 @@
 		FDB436671492DB0B00D5E278 /* daily */ = {
 			isa = PBXGroup;
 			children = (
-				FDB436681492DB0B00D5E278 /* 110.clean-tmps */,
-				FDB436691492DB0B00D5E278 /* 130.clean-msgs */,
-				FDB4366A1492DB0B00D5E278 /* 140.clean-rwho */,
-				FDB4366B1492DB0B00D5E278 /* 199.clean-fax */,
-				FDB4366C1492DB0B00D5E278 /* 310.accounting */,
-				FDB4366D1492DB0B00D5E278 /* 400.status-disks */,
-				FDB4366E1492DB0B00D5E278 /* 420.status-network */,
-				FDB4366F1492DB0B00D5E278 /* 430.status-rwho */,
 				FDB436701492DB0B00D5E278 /* 999.local */,
 			);
 			path = daily;
@@ -362,8 +336,6 @@
 		FDB436781492DB0B00D5E278 /* monthly */ = {
 			isa = PBXGroup;
 			children = (
-				FDB436791492DB0B00D5E278 /* 199.rotate-fax */,
-				FDB4367A1492DB0B00D5E278 /* 200.accounting */,
 				FDB4367B1492DB0B00D5E278 /* 999.local */,
 			);
 			path = monthly;
@@ -422,14 +394,16 @@
 		FDB4361D1492D22C00D5E278 /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
-				LastUpgradeCheck = 0440;
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
 			};
 			buildConfigurationList = FDB436201492D22C00D5E278 /* Build configuration list for PBXProject "crontabs" */;
 			compatibilityVersion = "Xcode 3.2";
-			developmentRegion = English;
+			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				en,
+				Base,
 			);
 			mainGroup = FDB4361B1492D22C00D5E278;
 			productRefGroup = FDB436311492D25500D5E278 /* Products */;
@@ -539,10 +513,40 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				APPLY_RULES_IN_COPY_FILES = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				CURRENT_PROJECT_VERSION = "$(RC_ProjectSourceVersion)";
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
 				PROVISIONING_PROFILE = "";
 				USE_HEADERMAP = NO;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -555,10 +559,38 @@
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
 				APPLY_RULES_IN_COPY_FILES = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_IDENTITY = "-";
 				CURRENT_PROJECT_VERSION = "$(RC_ProjectSourceVersion)";
 				DEAD_CODE_STRIPPING = YES;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
 				PROVISIONING_PROFILE = "";
 				USE_HEADERMAP = NO;
 				VERSIONING_SYSTEM = "apple-generic";
@@ -569,6 +601,7 @@
 		FDB436281492D24A00D5E278 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -576,6 +609,7 @@
 		FDB436291492D24A00D5E278 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;
@@ -583,6 +617,8 @@
 		FDB436391492D25500D5E278 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "-";
 				INSTALL_PATH = /usr/sbin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WARNING_CFLAGS = (
@@ -596,6 +632,8 @@
 		FDB4363A1492D25500D5E278 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "-";
 				INSTALL_PATH = /usr/sbin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				WARNING_CFLAGS = (
@@ -609,22 +647,37 @@
 		FDB4363D1492D27200D5E278 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "-";
 				INSTALL_PATH = /usr/libexec;
 				PRODUCT_NAME = "periodic-wrapper";
+				SDKROOT = macosx.internal;
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SDKROOT)$(SYSTEM_LIBRARY_DIR)/PrivateFrameworks",
+				);
 			};
 			name = Debug;
 		};
 		FDB4363E1492D27200D5E278 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_IDENTITY = "-";
 				INSTALL_PATH = /usr/libexec;
 				PRODUCT_NAME = "periodic-wrapper";
+				SDKROOT = macosx.internal;
+				SYSTEM_FRAMEWORK_SEARCH_PATHS = (
+					"$(inherited)",
+					"$(SDKROOT)$(SYSTEM_LIBRARY_DIR)/PrivateFrameworks",
+				);
 			};
 			name = Release;
 		};
 		FDB436451492D28D00D5E278 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Debug;
@@ -632,6 +685,7 @@
 		FDB436461492D28D00D5E278 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 			};
 			name = Release;

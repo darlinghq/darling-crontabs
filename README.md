@@ -2,7 +2,7 @@
 
 ## Upstream URL
 
-https://github.com/apple-oss-distributions/crontabs/tree/crontabs-54.140.1
+https://github.com/apple-oss-distributions/crontabs/tree/crontabs-64.60.1
 
 ## Updating Source
 
